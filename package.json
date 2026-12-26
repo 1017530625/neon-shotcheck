@@ -1,0 +1,11 @@
+{
+  "name": "neon-shotcheck",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "moon test && moon test --target js && moon build --target js && node smoke.mjs",
+    "check": "node check.mjs"
+  },
+  "license": "MIT",
+  "engines": {"node": ">=22.12"}
+}
