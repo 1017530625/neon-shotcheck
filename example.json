@@ -1,0 +1,12 @@
+{
+  "labels": ["Harbour", "Forest sign", "Two lamps"],
+  "seconds": [6, 5, 4],
+  "locked": [false, false, false],
+  "target": 20,
+  "fps": 25,
+  "overlaps": [0, 0],
+  "props": [
+    {"name": "light", "available": 1, "consumed": false, "counts": [0,0,2]},
+    {"name": "note", "available": 2, "consumed": true, "counts": [1,1,0]}
+  ]
+}
